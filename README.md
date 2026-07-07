@@ -40,7 +40,7 @@ pour optimiser les futures campagnes.
 - Pire mois : mai (6.5%) malgré le plus grand volume de contacts
 - Durée d'appel : les souscripteurs restent 2.5x plus longtemps en ligne
 
-# 🤖 Modèle Prédictif
+# 🤖 Modèle Prédictif (section Master fichier ipynb à jour)
 
 - **Algorithme retenu** : Logistic Regression (solver=saga, class_weight=balanced)
 - **Validation** : Cross-validation stratifiée 5 folds
