@@ -40,10 +40,12 @@ pour optimiser les futures campagnes.
 - Pire mois : mai (6.5%) malgré le plus grand volume de contacts
 - Durée d'appel : les souscripteurs restent 2.5x plus longtemps en ligne
 
-# Modèle Prédictif
+# 🤖 Modèle Prédictif
 
-- Algorithme retenu : Logistic Regression (solver=saga, class_weight=balanced)
-- Recall classe yes : 0.65 — détecte 65% des vrais souscripteurs
-- Random Forest testé mais moins performant sur le recall (0.29)
-- Choix métier : recall privilégié sur precision — mieux vaut contacter
+- **Algorithme retenu** : Logistic Regression (solver=saga, class_weight=balanced)
+- **Validation** : Cross-validation stratifiée 5 folds
+- **Recall classe yes** : 0.622 ± 0.006
+- **F1 classe yes** : 0.448 ± 0.004
+- **Random Forest** testé mais moins performant sur le recall (0.29)
+- **Choix métier** : recall privilégié sur precision — mieux vaut contacter
   un client de trop que rater un souscripteur potentiel
